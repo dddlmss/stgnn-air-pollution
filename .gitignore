@@ -1,0 +1,19 @@
+# raw data
+data/raw/
+
+# processed data (optional)
+data/processed/
+
+# model weights
+*.pt
+*.pth
+
+# python cache
+__pycache__/
+*.pyc
+
+# VSCode
+.vscode/
+
+# notebook checkpoints
+.ipynb_checkpoints/
